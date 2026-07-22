@@ -8,6 +8,7 @@ class CheckoutCoreApplicationTests {
 
 	@Test
 	void contextLoads() {
+		// This test simply verifies that the Spring application context can start successfully.
 	}
 
 }
