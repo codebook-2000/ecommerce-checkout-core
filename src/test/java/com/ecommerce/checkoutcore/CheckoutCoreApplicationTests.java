@@ -1,4 +1,4 @@
-package com.ecommerce.checkout_core;
+package com.ecommerce.checkoutcore;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
