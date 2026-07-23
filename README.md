@@ -3,6 +3,13 @@
 ## Overview
 This is a core cart service for a small online store. It features a PostgreSQL-backed product catalog, a Redis-backed highly available shopping cart, strict user isolation via JWT authentication, and an extensible discount calculation engine using the Strategy pattern. All currency math is handled using integers (cents) to prevent floating-point precision loss.
 
+## 📝 Project Write-Up
+As requested in the assignment requirements, a detailed write-up covering architectural decisions, trade-offs, and AI collaboration is included in this repository.
+
+Please refer to the [`WRITEUP.md`](./WRITEUP.md) file located in the root directory of this project for the complete answers.
+
+---
+
 ## Prerequisites
 * Java 21
 * Maven
